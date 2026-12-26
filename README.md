@@ -123,6 +123,10 @@ The full account of how the project came to be is on the [Credits and Making](ht
   The book is open at <a href="https://muarchives.com"><strong>muarchives.com</strong></a>.
 </p>
 
+<p align="center">
+  What you may and may not do with this material: <a href="LICENSE.md">Terms of Use</a>.
+</p>
+
 <p align="center"><sub>
   MU Online is a trademark of Webzen Inc. MU Archives is an independent project, conceived and developed by a fan for fans. It is not an official Webzen publication.
 </sub></p>
