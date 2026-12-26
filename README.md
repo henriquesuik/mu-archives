@@ -52,7 +52,7 @@ Readers can highlight passages and leave bookmarks; these are stored only in the
 
 | Language | Edition |
 |---|---|
-| Brazilian Portuguese | [muarchives.com](https://muarchives.com/) |
+| Brazilian Portuguese | [muarchives.com.br](https://muarchives.com.br/) |
 | English | [muarchives.com/en/](https://muarchives.com/en/) |
 | Spanish | [muarchives.com/es/](https://muarchives.com/es/) |
 | Vietnamese | [muarchives.com/vi/](https://muarchives.com/vi/) |
