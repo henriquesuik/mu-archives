@@ -42,24 +42,26 @@ Readers can highlight passages and leave bookmarks; these are stored only in the
   <img src="readme-assets/mobile-screens.webp" alt="Three phone screens: the cover, the opening of Book III chapter 7, and an Atlas entry" width="100%">
 </p>
 
-## Six Languages
+## Eight Languages
 
 <p align="center">
-  <img src="readme-assets/six-editions-chapter-ii3.webp" alt="The same spread of Book II, chapter 3, in Brazilian Portuguese, English, Korean, Japanese, Simplified Chinese and Traditional Chinese" width="100%">
+  <img src="readme-assets/eight-editions-chapter-ii3.webp" alt="The same spread of Book II, chapter 3, in Brazilian Portuguese, English, Spanish, Vietnamese, Korean, Japanese, Simplified Chinese and Traditional Chinese" width="100%">
 </p>
 
-<p align="center"><sub>The same spread of Book II, chapter 3, in the six editions. Left to right, top to bottom: Brazilian Portuguese, English, Korean, Japanese, Simplified Chinese, Traditional Chinese.</sub></p>
+<p align="center"><sub>The same spread of Book II, chapter 3, in the eight editions. Left to right, top to bottom: Brazilian Portuguese, English, Spanish, Vietnamese, Korean, Japanese, Simplified Chinese, Traditional Chinese.</sub></p>
 
 | Language | Edition |
 |---|---|
 | Brazilian Portuguese | [muarchives.com](https://muarchives.com/) |
 | English | [muarchives.com/en/](https://muarchives.com/en/) |
+| Spanish | [muarchives.com/es/](https://muarchives.com/es/) |
+| Vietnamese | [muarchives.com/vi/](https://muarchives.com/vi/) |
 | Korean | [muarchives.com/ko/](https://muarchives.com/ko/) |
 | Japanese | [muarchives.com/ja/](https://muarchives.com/ja/) |
 | Simplified Chinese | [muarchives.com/zh-cn/](https://muarchives.com/zh-cn/) |
 | Traditional Chinese | [muarchives.com/zh-tw/](https://muarchives.com/zh-tw/) |
 
-Brazilian Portuguese is the original edition. The other five are complete translations of the chronicle and of the Atlas. The Traditional Chinese edition follows the names used by Webzen's Taiwanese service rather than converting the Simplified Chinese text.
+Brazilian Portuguese is the original edition. The other seven are complete translations of the chronicle and of the Atlas. The Traditional Chinese edition follows the names used by Webzen's Taiwanese service rather than converting the Simplified Chinese text.
 
 ## Atlas and Records of the Continent
 
